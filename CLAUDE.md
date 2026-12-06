@@ -12,8 +12,8 @@ Discord-бот модерации (`../mod_bot`) — отдельные прое
 - `faceline_logo.jpg` — логотип в шапке и favicon. **Файла пока нет** — положить в корень.
 - Скачивание: всем ссылкам с классом `js-download-exe` скрипт ставит
   `https://github.com/<GITHUB_USER>/<GITHUB_REPO>/releases/latest/download/<EXE_FILENAME>`.
-  Константы — в скрипте внизу страницы (сейчас `km-bit12` / `FACELINE-LAUNCHER` /
-  `FACELINE.LAUNCHER.exe`). Репозиторий — `github.com/km-bit12/FACELINE-LAUNCHER`
+  Константы — в скрипте внизу страницы (сейчас `km-bit12` / `faceline-launcher` /
+  `FACELINE.LAUNCHER.exe`). Репозиторий — `github.com/km-bit12/faceline-launcher`
   (перенесён из `sh1ft1pro/FACELINE-LAUNCHER`, репозитория друга). Ссылки на GitHub — элементы `#nav-repo-link`, `#footer-repo-link`.
 - `.exe` в git не коммитим (`.gitignore`): новую версию загружать в GitHub Releases,
   имя файла в релизе должно совпадать с `EXE_FILENAME` (GitHub меняет пробелы на точки).
